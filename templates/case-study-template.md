@@ -2,44 +2,88 @@
 
 ## Project Overview
 
-Write a short summary of the project.
+Write a short summary of the project and what it does.
 
 ## Problem Statement
 
 What problem does this project solve?
 
+## Why This Project Matters
+
+Why is this project useful, interesting, or relevant?
+
 ## Dataset
 
-What data was used?
+Describe the dataset.
 
-## Technologies Used
+### Columns
 
-- Python
-- Pandas
-- Scikit-learn
-- Streamlit
+| Column | Description |
+|---|---|
+| `column_name` | Description |
+
+## Machine Learning Type
+
+Choose one:
+
+- Classification
+- Regression
+- Clustering
+- Recommendation System
+- NLP
 
 ## Model Used
 
-Which model or algorithm was used and why?
+Write the algorithm name and why you selected it.
 
 ## Workflow
 
-1. Data collection
-2. Data cleaning
-3. Model training
-4. Model evaluation
-5. App or interface creation
-6. Documentation
+```text
+Data Collection
+    |
+    v
+Data Cleaning
+    |
+    v
+EDA
+    |
+    v
+Model Training
+    |
+    v
+Evaluation
+    |
+    v
+Application / Output
+```
 
-## Challenges
+## Evaluation
 
-What problems came up while building?
+Mention metrics such as:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- MAE
+- RMSE
 
 ## Results
 
-What was the final outcome?
+Summarize final output and sample predictions.
+
+## Challenges
+
+Write the main challenges faced.
+
+## What I Learned
+
+Write the concepts and skills learned from the project.
+
+## Limitations
+
+Mention current weaknesses or assumptions.
 
 ## Future Improvements
 
-What can be improved later?
+List improvements that can be made later.
